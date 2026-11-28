@@ -118,3 +118,50 @@
   justify-self: end;
   font-weight: 700;
 }
+
+.main {
+  display: grid;
+  gap: var(--section-gap);
+  margin: var(--main-gap) 0;
+}
+
+.section {
+  display: grid;
+  gap: 20px;
+  padding: 0 var(--page-padding);
+}
+
+.section__title {
+  color: var(--contrast-color);
+}
+
+.section__subtitle {
+  font-weight: 700;
+}
+
+.section__content {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  display: grid;
+  gap: 10px;
+}
+
+.card__title_weight_regular {
+  font-weight: 400;
+}
+
+.card__link {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+.card__link:hover {
+  border-bottom: 1px solid currentColor;
+}
+
+.card__link:focus-visible {
+  outline: 1px solid currentColor;
+}
