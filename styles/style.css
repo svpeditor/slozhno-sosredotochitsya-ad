@@ -10,3 +10,111 @@
   font-size: var(--font-size);
   line-height: var(--line-height);
 }
+
+.title-decor {
+  background-color: var(--accent-color);
+  color: var(--on-accent-color);
+}
+
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  border: 0 solid var(--contrast-color);
+}
+
+.decorated-zone::before {
+  top: var(--page-padding);
+  right: var(--page-padding);
+  border-width: 1px 1px 0 0;
+}
+
+.decorated-zone::after {
+  bottom: var(--page-padding);
+  left: var(--page-padding);
+  border-width: 0 0 1px 1px;
+}
+
+.header {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  height: 100vh;
+  min-height: var(--screen-min-height);
+  padding: var(--page-padding);
+}
+
+.header__rec {
+  position: absolute;
+  top: var(--page-padding);
+  right: calc(var(--page-padding) + 9px);
+  padding-right: 19px;
+  color: var(--accent-color);
+  line-height: 26px;
+}
+
+.header__rec::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  right: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  box-shadow: 0 0 4px 2px var(--accent-color);
+}
+
+.header__theme-menu {
+  align-self: center;
+  justify-self: end;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  min-width: 70px;
+  height: 26px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  background: none;
+  color: var(--contrast-color);
+  text-transform: lowercase;
+  cursor: pointer;
+}
+
+.header__theme-menu-button:hover {
+  border-color: var(--hover-color);
+}
+
+.header__theme-menu-button:focus-visible {
+  outline: none;
+  border-bottom-color: var(--contrast-color);
+}
+
+.header__theme-menu-button_active {
+  border-color: var(--contrast-color);
+  pointer-events: none;
+}
+
+.header__title {
+  color: var(--title-color);
+  font-size: var(--title-size);
+  line-height: var(--title-line-height);
+  text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+.header__description {
+  align-self: center;
+  justify-self: end;
+  font-weight: 700;
+}
